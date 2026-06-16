@@ -1,0 +1,46 @@
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.hidden {
+  visibility: hidden;
+}
+/* Center wrapper container housing the visual system */
+.traffic-light-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background-color: #222222;
+  padding: 20px;
+  border-radius: 24px;
+  width: 80px;
+  margin: 40px auto;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+/* Base style shared among all individual bulbs */
+.light {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #444444; /* Dim color when unlit */
+  transition: background-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+/* Individual illuminated active light variations */
+.light.red.active {
+  background-color: #ff3b30;
+  box-shadow: 0 0 20px #ff3b30;
+}
+
+.light.yellow.active {
+  background-color: #ffcc00;
+  box-shadow: 0 0 20px #ffcc00;
+}
+
+.light.green.active {
+  background-color: #34c759;
+  box-shadow: 0 0 20px #34c759;
+}
