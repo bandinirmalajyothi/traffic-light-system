@@ -52,7 +52,7 @@ export function Traffic() {
       <div>
         {Object.keys(LIGHT_CONFIG).map((color) => {
           return (
-            <div className={`${currentLight === color ? "" : "hidden"}`}>
+            <div key={color} className={`${currentLight === color ? "" : "hidden"}`}>
               {color}
             </div>
           );
